@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Khode.Assessment.Tests/Khode.Assessment.Tests.csproj" />
+  <Project Path="Khode.Assessment/Khode.Assessment.csproj" />
+</Solution>
